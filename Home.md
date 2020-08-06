@@ -31,3 +31,8 @@ Bypass Cell Premium
 Pantangan :
 - Tidak boleh reset pabrik
 - Tidak boleh update ios
+
+Syarat Khusus Bypass Cell
+- Baseband masih normal ( Tidak rusak )
+- No MEID ( Tidak ada MEID )
+- iPhone 7 - X
