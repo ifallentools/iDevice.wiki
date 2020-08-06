@@ -1,4 +1,4 @@
-Bypass Wifi Standart
+Bypass Wifi Standart  ( 5s - X )
 - Wifi Only ( Pasti )
 - Download Appstore lancar
 - Safeshutdown ( Mode Sleep )
@@ -8,7 +8,7 @@ Pantangan :
 - Tidak boleh update iOS
 
 
-Bypass Wifi Premium
+Bypass Wifi Premium   ( 5s - X )
 - Wifi Only ( Pasti )
 - Download Appstore lancar
 - Notif lancar / gak ada delay
@@ -20,7 +20,7 @@ Pantangan :
 - Tidak boleh update ios
 
 
-Bypass Cell Premium
+Bypass Cell Premium   ( 7 - X )
 - Simcard ( LTE, Tlf, SMS )
 - Download Appstore lancar
 - Notif lancar / gak ada delay
@@ -34,5 +34,5 @@ Pantangan :
 
 Syarat Khusus Bypass Cell
 - Baseband masih normal ( Tidak rusak )
-- No MEID ( Tidak ada MEID )
+- No MEID ( Tidak ada MEID ) - MEID TIDAK BISA DIHILANGKAN !!!!
 - iPhone 7 - X
